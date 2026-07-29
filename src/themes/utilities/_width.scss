@@ -10,7 +10,7 @@
   }
 
   @for $i from 1 through 200 {
-    .w-#{$i * 4}px {
+    .w-#{$i * 4} {
       width: #{$i * 4}px;
     }
   }
